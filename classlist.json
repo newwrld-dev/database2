@@ -1,0 +1,13 @@
+{
+  "classes": [
+    {
+      "id": 1,
+      "subject": "Maths",
+      "link": "https://zoom.us",
+      "description": "Algebra",
+      "time": "18:30",
+      "date": "2025-03-20",
+      "timestamp": 1742495400000
+    }
+  ]
+}

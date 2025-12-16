@@ -1,0 +1,55 @@
+{
+
+"BOT_NAME": "𝐒𝐔𝐋𝐀-𝐌𝐃",
+"VERSION": "0.0.0",
+"CREATED_BY": "SULAKSHA MADARA",
+"ALIVE_NEWS": "`හරි හරි බලමුකෝ 🤫`",
+  
+"replyMsg": {
+  
+  "giveme": "*Please give me text ❓*",
+
+  "giveut": "*Please give me Url or Text ❓*",
+
+  "not_fo": "*❌ I Couldn't find anything :(*",
+
+  "url": "*Please give me Url ❓*",
+  
+  "valid_url": "*This Url is invalid ❌ Please give me valid Url ❗*",
+
+  "size_big": "*File size is too big ❌*",
+
+  "own_cmd": "*This is Owner Commad ‼*",
+
+  "pre_cmd": "`Your not premier user` 🚫\n\n*අප්පෝ හැමදේම නිකම් ගන්න බලන්න එපා😫*\n\n https://wa.me/+94702884908?text=premiumඕනි",
+
+  "ald_set": "*Already set* 😒✅",
+
+  "only_gp": "This is group command ❗",
+
+  "inb_cmd": "This is inbox command ❗",
+
+  "give_adm": "Please give me admin first 🤦🏻‍♂️",
+
+  "you_adm": "Your Must Be Admin First 😑",
+
+  "need_jid": "Please give me jid ❓",
+
+  "valid_jid": "*This not jid ❌ Please give me valid jid ❗*",
+
+  "ald_approve_jid": "Jid approve accept ✔",
+
+  "ald_approve_alljid": "All Jid approve accept ✔",
+
+  "ald_reapprove_jid": "Jid approve reject ✔",
+
+  "ald_reapprove_alljid": "All Jid approve reject ✔",
+
+  "band_users": "❌ *𝐘𝐎𝐔 𝐀𝐑𝐄 𝐁𝐀𝐍𝐍𝐄𝐃 𝐅𝐑𝐎𝐌 𝐔𝐒𝐈𝐍𝐆 𝐒𝐔𝐋𝐀-𝐌𝐃...*\n\n*contact SULA-MD Owner 94760663483 Remove your Ban* 🔖🫟\n",
+
+  "erro": "Error",
+
+  "err": "*An error occurred 🧑‍🎨❌*"
+}
+
+}
